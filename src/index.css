@@ -21,8 +21,14 @@
 
   --color-highlight: #f5a623;
   --color-surface: #1a2329;
+  
 }
-
+/* فقط على الشاشات العريضة (لاب توب / ديسكتوب) */
+@media (min-width: 1024px) {
+  html {
+    font-size: 90%; 
+  }
+}
 
 @keyframes spin-slow {
   from {
